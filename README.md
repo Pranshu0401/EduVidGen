@@ -17,6 +17,9 @@ EduVidGenAi is an AI-powered platform for generating animated educational videos
 ## 🏗️ Architecture Overview
 [![Architecture diagram of pranshu0401/eduvidgen](https://gitdiagram.com/pranshu0401/eduvidgen/diagram.png)](https://gitdiagram.com/pranshu0401/eduvidgen?utm_source=readme&utm_medium=picture)
 
+<img width="7270" height="9019" alt="diagram" src="https://github.com/user-attachments/assets/1b00e9f2-f4fc-4fba-bd20-47336f19f506" />
+
+
 ### Frontend
 
 - **Framework:** Next.js (React)
