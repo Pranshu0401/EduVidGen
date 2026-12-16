@@ -6,7 +6,7 @@ EduVidGenAi is an AI-powered platform for generating animated educational videos
 
 ## ✨ Features
 
-- **AI-Powered Narration:** Uses large language models to generate educational explanations and voiceovers.
+- **AI-Powered Narration:** Uses large language models to generate educational explanations and voiceovers (yet to add this feature).
 - **Manim-Based Animation:** Renders videos using Python’s Manim library in 2D/3D.
 - **Personal Dashboard:** Each user gets a dashboard to store and rewatch generated videos.
 - **Custom Topics:** Just type a topic and get a detailed, visual explanation video.
