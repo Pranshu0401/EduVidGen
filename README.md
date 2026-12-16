@@ -52,8 +52,8 @@ EduVidGenAi is an AI-powered platform for generating animated educational videos
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/priyanshu2393/EduVidGenAi.git
-cd EduVidGenAi
+git clone https://github.com/Pranshu0401/EduVidGen.git
+cd EduVidGen
 ```
 
 ### 2. Set up the Backend
